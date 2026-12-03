@@ -1,0 +1,28 @@
+[
+  {
+    "company": "Northside Premier Roofing Co.",
+    "industry": "Roofing Contractors",
+    "country": "United States",
+    "country_code": "US",
+    "state": "Texas",
+    "city": "Austin",
+    "address": "1200 Congress Ave, Austin, TX 78701",
+    "rating": 4.9,
+    "review_count": "185 (Google)",
+    "review_source_url": "https://example.org/reviews/northside-roofing",
+    "website": "https://example.org/northside-roofing",
+    "website_status": "WEBSITE EXISTS — TECHNICAL ISSUE OBSERVED",
+    "observed_issues": "WordPress homepage takes 3.42s to respond, lacks an inline HTML quote form (form=False), and has no WhatsApp intake (wa=False).",
+    "phone": "+1 512-555-0148",
+    "email": "estimates@northside-example.com",
+    "owner": "Jordan Vance",
+    "role": "Owner",
+    "profile_url": "https://example.org/northside-roofing",
+    "activity_evidence": "4.9 stars across 185 Google reviews; licensed residential storm & metal roofer.",
+    "recommended_service": "WordPress Speed Rescue + Embedded Roof Quote Funnel & WhatsApp Intake",
+    "commercial_opportunity": "185-review local roofer losing mobile inspection bookings to 3.42s latency and form=False.",
+    "score": 88,
+    "additional_evidence_url": "https://example.org/directory/northside-roofing",
+    "technical_notes": "Live audit: HTTP 200 (3.42s) WordPress; vp=True, form=False, wa=False."
+  }
+]

@@ -15,14 +15,14 @@ Simply install the skill, drop your Google Drive / Google Sheets / Excel link (o
 
 ### Windows (PowerShell)
 ```powershell
-git clone https://github.com/YOUR_USERNAME/hybrid-lead-architect.git
+git clone https://github.com/IsmeetPandey/hybrid-lead-architect.git
 cd hybrid-lead-architect
 .\install.ps1
 ```
 
 ### macOS / Linux
 ```bash
-git clone https://github.com/YOUR_USERNAME/hybrid-lead-architect.git
+git clone https://github.com/IsmeetPandey/hybrid-lead-architect.git
 cd hybrid-lead-architect
 chmod +x install.sh && ./install.sh
 ```
